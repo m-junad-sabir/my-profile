@@ -57,7 +57,7 @@ what_i_do:
 currently:
   - Engineering the IBIS-IRSA water-telemetry portal (27 remote sites)
   - Adding SignalR real-time updates to replace HTTP polling
-  - Learning Docker & Kubernetes + AWS Cloud Practitioner (CLF-C02)
+  - Taking Udemy courses (in progress): Docker & Kubernetes · AWS Cloud Practitioner CLF-C02 prep
 
 highlights:
   - 🥇 Gold Medal @ Farmdar for ML crop-mapping delivery
@@ -93,7 +93,7 @@ highlights:
 
 <h4 align="center">☁️ DevOps · Cloud · Tools</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab,docker,kubernetes,aws,vercel,netlify,postman,vscode,visualstudio&perline=12&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,gitlab,vercel,netlify,postman,vscode,visualstudio&perline=9&theme=dark" />
 </p>
 
 <h4 align="center">🌍 GIS &amp; Remote Sensing</h4>
