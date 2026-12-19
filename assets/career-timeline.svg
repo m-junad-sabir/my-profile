@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="Career timeline">
+<defs><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<style>.yr{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:13px;font-weight:700}.org{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:15px;font-weight:800;fill:#f1f5f9}.role{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-size:13px;fill:#cbd5e1}.det{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:10.5px;fill:#94a3b8}
+.track{stroke-dasharray:760;stroke-dashoffset:760;animation:draw 2.8s .2s ease-in-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fade{from{opacity:0}to{opacity:1}}</style>
+<rect width="1000" height="270" rx="18" fill="#020617"/>
+<line x1="120" y1="135" x2="880" y2="135" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+<line x1="120" y1="135" x2="880" y2="135" stroke="url(#ln)" stroke-width="4" stroke-linecap="round" class="track"/>
+<circle r="5" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite" path="M120 135H880"/><animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite"/></circle>
+<g style="opacity:0;animation:fade .6s 0.4s ease-out forwards">
+<line x1="120.0" y1="135" x2="120.0" y2="107" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="120.0" cy="135" r="9" fill="#020617" stroke="#38bdf8" stroke-width="3"/>
+<circle cx="120.0" cy="135" r="9" fill="none" stroke="#38bdf8"><animate attributeName="r" values="9;20" dur="2s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2s" begin="0.4s" repeatCount="indefinite"/></circle>
+<text x="120.0" y="43" text-anchor="middle" class="yr" fill="#38bdf8">2021</text>
+<text x="120.0" y="63" text-anchor="middle" class="org">NESPAK</text>
+<text x="120.0" y="81" text-anchor="middle" class="role">GIS Internee</text>
+<text x="120.0" y="98" text-anchor="middle" class="det">Cadastral Parcel Mapping</text></g><g style="opacity:0;animation:fade .6s 0.9s ease-out forwards">
+<line x1="310.0" y1="135" x2="310.0" y2="163" stroke="#818cf8" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="310.0" cy="135" r="9" fill="#020617" stroke="#818cf8" stroke-width="3"/>
+<circle cx="310.0" cy="135" r="9" fill="none" stroke="#818cf8"><animate attributeName="r" values="9;20" dur="2s" begin="0.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2s" begin="0.9s" repeatCount="indefinite"/></circle>
+<text x="310.0" y="183" text-anchor="middle" class="yr" fill="#818cf8">2022</text>
+<text x="310.0" y="203" text-anchor="middle" class="org">PITB</text>
+<text x="310.0" y="221" text-anchor="middle" class="role">GIS Internee</text>
+<text x="310.0" y="238" text-anchor="middle" class="det">NIC Parcel Mapping</text></g><g style="opacity:0;animation:fade .6s 1.4s ease-out forwards">
+<line x1="500.0" y1="135" x2="500.0" y2="107" stroke="#34d399" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="500.0" cy="135" r="9" fill="#020617" stroke="#34d399" stroke-width="3"/>
+<circle cx="500.0" cy="135" r="9" fill="none" stroke="#34d399"><animate attributeName="r" values="9;20" dur="2s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2s" begin="1.4s" repeatCount="indefinite"/></circle>
+<text x="500.0" y="43" text-anchor="middle" class="yr" fill="#34d399">2022–24</text>
+<text x="500.0" y="63" text-anchor="middle" class="org">Farmdar</text>
+<text x="500.0" y="81" text-anchor="middle" class="role">Geospatial Data Analyst</text>
+<text x="500.0" y="98" text-anchor="middle" class="det">ML Crop Mapping · 🥇 Gold</text></g><g style="opacity:0;animation:fade .6s 1.9s ease-out forwards">
+<line x1="690.0" y1="135" x2="690.0" y2="163" stroke="#fbbf24" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="690.0" cy="135" r="9" fill="#020617" stroke="#fbbf24" stroke-width="3"/>
+<circle cx="690.0" cy="135" r="9" fill="none" stroke="#fbbf24"><animate attributeName="r" values="9;20" dur="2s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2s" begin="1.9s" repeatCount="indefinite"/></circle>
+<text x="690.0" y="183" text-anchor="middle" class="yr" fill="#fbbf24">2024</text>
+<text x="690.0" y="203" text-anchor="middle" class="org">Parexcel Consulting</text>
+<text x="690.0" y="221" text-anchor="middle" class="role">GIS Engineer</text>
+<text x="690.0" y="238" text-anchor="middle" class="det">PostGIS · Mapbox · ArcGIS Online</text></g><g style="opacity:0;animation:fade .6s 2.4s ease-out forwards">
+<line x1="880.0" y1="135" x2="880.0" y2="107" stroke="#f472b6" stroke-width="2" stroke-dasharray="3 3"/>
+<circle cx="880.0" cy="135" r="9" fill="#020617" stroke="#f472b6" stroke-width="3"/>
+<circle cx="880.0" cy="135" r="9" fill="none" stroke="#f472b6"><animate attributeName="r" values="9;20" dur="2s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2s" begin="2.4s" repeatCount="indefinite"/></circle>
+<text x="880.0" y="43" text-anchor="middle" class="yr" fill="#f472b6">2024–Now</text>
+<text x="880.0" y="63" text-anchor="middle" class="org">TURKPAK (NESPAK)</text>
+<text x="880.0" y="81" text-anchor="middle" class="role">WebGIS Developer</text>
+<text x="880.0" y="98" text-anchor="middle" class="det">.NET 8 · React · ArcGIS</text></g>
+</svg>
